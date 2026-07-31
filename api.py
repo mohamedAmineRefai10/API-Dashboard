@@ -1,4 +1,4 @@
-from flask import Flask, jsonify
+import Flask, jsonify
 import random
 from datetime import datetime
 import mysql.connector
